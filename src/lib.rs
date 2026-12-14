@@ -101,7 +101,7 @@ impl Default for PixelOrder {
 
 #[path = "."]
 mod asynchronous {
-    use bisync::asynchronous::*;
+    use bisync2::asynchronous::*;
     use embedded_hal_async::spi::SpiBus;
     use smart_leds_trait::SmartLedsWriteAsync as SmartLedsWrite;
     mod writer;
@@ -111,7 +111,7 @@ pub use asynchronous::Apa102Writer as Apa102WriterAsync;
 
 #[path = "."]
 mod blocking {
-    use bisync::synchronous::*;
+    use bisync2::synchronous::*;
     use embedded_hal::spi::SpiBus;
     use smart_leds_trait::SmartLedsWrite;
     #[allow(clippy::duplicate_mod)]

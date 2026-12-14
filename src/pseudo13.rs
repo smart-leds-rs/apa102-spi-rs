@@ -22,7 +22,7 @@ pub(crate) fn five_bit_bitshift(mut in_color: RGB16, mut brightness: u8) -> Apa1
             green: 0,
             blue: 0,
             // using u5::new unconditionally would panic for brightness > u5::MAX
-            brightness: u5::new(brightness.max(u5::MAX.into())),
+            brightness: u5::new(brightness.min(u5::MAX.into())),
         };
     }
 
